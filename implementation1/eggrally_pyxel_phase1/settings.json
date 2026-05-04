@@ -1,0 +1,66 @@
+{
+	"general": {
+		"screenWidth": 320,
+		"screenHeight": 240,
+		"fps": 30
+	},
+	"hud": {
+		"XHPOffset": 20,
+		"YHPOffset": 5,
+		"XVictoryOffset": 20,
+		"YVictoryOffset": 20,
+		"XScoreCounterOffset": 150,
+		"YScoreCounterOffset": 100,
+		"XTimerOffset": 130,
+		"YTimerOffset": 108,
+		"TextColor": 7,
+		"EggHPColor": 3,
+		"EggnemyHPColor": 8
+	},
+	"world": {
+		"color": 0,
+		"width": 1600,
+		"height": 1600,
+		"XOffset": 160,
+		"YOffset": 120
+	}, 
+	"border": {
+		"x": 25,
+		"y": 25,
+		"width": 1550,
+		"height": 1550,
+		"color": 7
+	},
+	"egg": {
+		"width": 16,
+ 		"height": 16,
+ 		"color": 3,
+ 		"speed": 3,
+ 		"maxHP": 20,
+ 		"damage": 1,
+ 		"range": 30,
+		"safeSpawnRadius": 40
+	},
+	"eggnemy": {
+		"initialEnemyNumber": 10,
+		"width": 12,
+ 		"height": 12,
+ 		"color": 15,
+ 		"speed": 1,
+ 		"maxHP": 2,
+ 		"invinTime": 0,
+ 		"damage": 1,
+ 		"range": 0
+	},
+	"boss": {
+		"width": 36,
+ 		"height": 36,
+ 		"color": 2,
+ 		"speed": 2,
+ 		"maxHP": 20,
+ 		"invinTime": 0,
+ 		"damage": 3,
+ 		"range": 0,
+		"trigger": 30
+	}
+}

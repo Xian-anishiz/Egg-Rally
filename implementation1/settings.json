@@ -1,0 +1,94 @@
+{
+	"general": {
+		"screenWidth": 480,
+		"screenHeight": 360,
+		"fps": 30
+	},
+	"hud": {
+		"XHPOffset": 20,
+		"YHPOffset": 5,
+		"XVictoryOffset": 10,
+		"YVictoryOffset": 20,
+		"XScoreCounterOffset": 225,
+		"YScoreCounterOffset": 160,
+		"XRestartOffset": 15,
+		"YRestartOffset": 20,
+		"XTimerOffset": 205,
+		"YTimerOffset": 160,
+		"XLeaderboardOffset": 225,
+		"YLeaderboardOffset": 130,
+		"XLoadStatOffset": 205,
+		"YLoadStatOffset": 130,
+		"textColor": 7,
+		"eggHPColor": 3,
+		"eggnemyHPColor": 8
+	},
+	"world": {
+		"color": 0,
+		"width": 1600,
+		"height": 1600,
+		"XOffset": 240,
+		"YOffset": 180
+	}, 
+	"border": {
+		"x": 25,
+		"y": 25,
+		"width": 1550,
+		"height": 1550,
+		"color": 7
+	},
+	"egg": {
+		"width": 16,
+ 		"height": 16,
+ 		"color": 3,
+ 		"speed": 3,
+ 		"maxHP": 20,
+ 		"attack": 1,
+ 		"range": 40
+	},
+	"eggnemy": {
+		"width": 16,
+ 		"height": 16,
+ 		"color": 15,
+ 		"speed": 1,
+ 		"maxHP": 2,
+ 		"invinTime": 0,
+ 		"attack": 1,
+ 		"range": 0
+		},
+	"boss": {
+		"width": 32,
+ 		"height": 32,
+ 		"color": 2,
+ 		"speed": 2,
+ 		"maxHP": 20,
+ 		"invinTime": 0,
+ 		"attack": 3,
+ 		"range": 0
+	},
+	"gameplay": {
+		"levelUpTrigger": 10,
+		"HPEnhancement": 2,
+		"spdEnhancement": 1,
+		"atkEnhancement": 1,
+		"safeSpawnRadius": 150,
+		"trigger": 20,
+		"initialEnemyNumber": 10,
+		"maxEnemyNumber": 50,
+		"eggnemySpawnChance": 3,
+		"HPIncreaseScale": 2,
+        "atkIncreaseScale": 1,
+        "spdIncreaseScale": 1
+	},
+	"enhancementWindow": {
+		"XOffset": 70,
+		"YOffset": 100,
+		"XTextOffset": 20,
+		"YTextOffset": 10,
+		"textColor": 7,
+		"width": 140,
+		"height": 50,
+		"rectColor": 0,
+		"borderColor": 7
+	}
+}

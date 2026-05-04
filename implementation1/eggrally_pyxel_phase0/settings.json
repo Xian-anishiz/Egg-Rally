@@ -1,0 +1,34 @@
+{
+	"general": {
+		"fps": 30
+	},
+	"hud": {
+		"XHPOffset": 20,
+		"YHPOffset": 5,
+		"TextColor": 7,
+		"EggHPColor": 3
+	},
+	"world": {
+		"color": 0,
+		"width": 800,
+		"height": 800
+	},
+	"egg": {
+		"width": 16,
+ 		"height": 16,
+ 		"color": 3,
+ 		"speed": 3,
+ 		"maxHP": 20,
+ 		"damage": 1,
+ 		"range": 30,
+		"safeSpawnRadius": 40
+	},
+	"eggnemy": {
+		"initialEnemyNumber": 10,
+		"width": 12,
+ 		"height": 12,
+ 		"color": 15,
+ 		"speed": 1,
+ 		"damage": 1
+	}
+}
